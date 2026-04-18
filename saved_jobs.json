@@ -1,0 +1,41 @@
+[
+  {
+    "source": "greenhouse",
+    "board": "coinbase",
+    "id": 7611268,
+    "title": "Security Engineer, CorpSec",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/7611268?gh_jid=7611268",
+    "group": "security",
+    "score": 93.0,
+    "resume_match": 34.01,
+    "final_score": 113.41
+  },
+  {
+    "source": "greenhouse",
+    "board": "coinbase",
+    "id": 7647593,
+    "title": "Trade Surveillance Associate",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/7647593?gh_jid=7647593",
+    "group": "security",
+    "score": 88.0,
+    "resume_match": 30.35,
+    "final_score": 106.21
+  },
+  {
+    "source": "greenhouse",
+    "board": "coinbase",
+    "id": 7701657,
+    "title": "Blockchain Security Engineer",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/7701657?gh_jid=7701657",
+    "group": "security",
+    "score": 73.0,
+    "resume_match": 33.14,
+    "final_score": 92.88
+  }
+]

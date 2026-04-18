@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Credit Business Analyst, Banking Fraud",
+    "company": "Robinhood",
+    "location": "Menlo Park, CA; New York, NY; Washington, DC",
+    "priority": "Medium",
+    "resume_match": 28.051,
+    "final_score": 89.831,
+    "url": "https://boards.greenhouse.io/robinhood/jobs/7513613?t=gh_src=&gh_jid=7513613",
+    "status": "pending"
+  },
+  {
+    "title": "User Risk Strategist, Deal Advisory ",
+    "company": "Stripe",
+    "location": "Chicago, US-Remote",
+    "priority": "High",
+    "resume_match": 36.327,
+    "final_score": 89.796,
+    "url": "https://stripe.com/jobs/search?gh_jid=7594866",
+    "status": "pending"
+  },
+  {
+    "title": "Internal Audit Analyst",
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "priority": "High",
+    "resume_match": 33.68,
+    "final_score": 84.208,
+    "url": "https://www.coinbase.com/careers/positions/7683744?gh_jid=7683744",
+    "status": "pending"
+  },
+  {
+    "title": "Global Benefits Intern (Summer 2026)",
+    "company": "Okta",
+    "location": "Bellevue, Washington; San Francisco, California",
+    "priority": "High",
+    "resume_match": 30.436,
+    "final_score": 71.262,
+    "url": "https://www.okta.com/company/careers/opportunity/7547730?gh_jid=7547730",
+    "status": "pending"
+  },
+  {
+    "title": "Company Planning & Operations Intern (Summer 2026)",
+    "company": "Okta",
+    "location": "Bellevue, Washington",
+    "priority": "High",
+    "resume_match": 30.244,
+    "final_score": 71.146,
+    "url": "https://www.okta.com/company/careers/opportunity/7630315?gh_jid=7630315",
+    "status": "pending"
+  }
+]
